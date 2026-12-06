@@ -12,7 +12,7 @@
 
 東京都市大学 情報科学科所属の学生です。
 
-線形代数学から後退安定なアルゴリズムを理論的な面から学習を進めています。**統計学習** を趣味的に勉強しています。
+Krylov部分空間における反復法に興味があります。
 
 *A CS student at Tokyo City University — into numerical linear algebra, and studying statistical learning for fun.*
 
