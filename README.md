@@ -14,11 +14,10 @@
 
 Krylov部分空間における反復法に興味があります。
 
-*A CS student at Tokyo City University — into numerical linear algebra, and studying statistical learning for fun.*
 
 ## 🌱 いま学んでいること / Now Learning
 
-- **数値線形代数学** — 固有値問題
+- **数値線形代数学** — Krylov部分空間上の反復法
 - **統計学習 / Statistical Learning** — 趣味として。ISLP（Python 版）を中心に
 
 ## 🛠 技術スタック / Tech Stack
